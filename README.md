@@ -95,3 +95,7 @@ tools/                ruleset/icon generators, test-list fetcher
 ```
 
 Architecture: [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md).
+
+## License
+
+Aegis Shield's code is released under the [MIT License](LICENSE). Filter lists are not part of this repository: the extension downloads them from their publishers at runtime, and each list keeps its own license (listed on the dashboard's About page).
