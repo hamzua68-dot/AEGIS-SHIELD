@@ -1,0 +1,6 @@
+# Real filter lists downloaded for tests (not redistributed — see tools/fetch-test-lists.sh)
+tests/fixtures/lists/
+tests/e2e/last-results.json
+*.zip
+extension/_metadata/
+tests/fixtures/certs/*.pem

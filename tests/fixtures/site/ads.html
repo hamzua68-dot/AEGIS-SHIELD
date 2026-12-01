@@ -1,0 +1,26 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Test News</title>
+<style>body{font-family:sans-serif;margin:20px;min-height:1200px} .box{margin:10px 0;background:#eee}</style></head>
+<body>
+<h1>Test News — controlled ad test page</h1>
+<p>Each element below exercises one Aegis Shield feature.</p>
+<img id="ad-img" src="http://ad.doubleclick.net:__PORT__/pixel.gif" width="10" height="10">
+<img id="ga-img" src="http://www.google-analytics.com:__PORT__/collect?v=1&cid=123" width="10" height="10">
+<img id="ok-img" src="http://cdn.news.test:__PORT__/pixel.gif" width="10" height="10">
+<div class="adsbygoogle box" id="cos1" style="height:50px">generic ad slot</div>
+<div id="onetrust-banner-sdk" class="box">Cookie banner (hidden only in Advanced/Maximum)</div>
+<div class="xq-partner-unit box" id="smart1" style="width:300px;height:250px"><span>Advertisement</span>
+  <iframe src="http://unknown-adnet.test:__PORT__/frame.html" width="300" height="200" style="border:0"></iframe></div>
+<div class="custom-promo box" id="custom1" style="height:40px">Custom promo (hidden after custom rule)</div>
+<article id="content"><p>Real article content that must never be hidden. Lorem ipsum dolor sit amet.</p></article>
+<div id="dyn-target"></div>
+<script>
+  for (const id of ['ad-img','ga-img','ok-img']) {
+    const el = document.getElementById(id);
+    el.addEventListener('error', () => el.dataset.state = 'blocked');
+    el.addEventListener('load', () => el.dataset.state = 'loaded');
+  }
+  setTimeout(() => { const d = document.createElement('div'); d.className = 'ad-banner box'; d.id = 'dyn1'; d.textContent = 'dynamic ad inserted later'; d.style.height='40px'; document.getElementById('dyn-target').append(d); }, 1500);
+  document.body.addEventListener('click', (e) => { if (e.target === document.body || e.target.tagName === 'P') window.__popup = window.open('http://popads.net:__PORT__/landing'); });
+</script>
+</body></html>

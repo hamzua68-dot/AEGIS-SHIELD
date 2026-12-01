@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dangerous site blocked</title>
+  <link rel="icon" href="../icons/icon-32.png">
+  <link rel="stylesheet" href="theme.css">
+  <style>
+    body { min-height: 100vh; display: grid; place-items: center; padding: 24px; background: radial-gradient(800px 400px at 50% -10%, var(--bad-soft), transparent), var(--bg); }
+    .box { max-width: 560px; width: 100%; padding: 32px; }
+    .orb { width: 64px; height: 64px; border-radius: 20px; display: grid; place-items: center; background: var(--bad-soft); color: var(--bad); margin-bottom: 18px; }
+    .orb svg { width: 34px; height: 34px; }
+    h1 { font-size: 24px; margin-bottom: 8px; }
+    .url { font-family: var(--mono); font-size: 12.5px; word-break: break-all; background: var(--surface-2); border: 1px solid var(--border); border-radius: 10px; padding: 10px 12px; margin: 16px 0; }
+    .actions { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 20px; }
+  </style>
+</head>
+<body>
+  <main class="card box" id="box"></main>
+  <script type="module" src="blocked.js"></script>
+</body>
+</html>

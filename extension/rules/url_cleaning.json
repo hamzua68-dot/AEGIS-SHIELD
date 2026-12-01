@@ -1,0 +1,1190 @@
+[
+ {
+  "id": 1,
+  "priority": 1,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "transform": {
+     "queryTransform": {
+      "removeParams": [
+       "utm_source"
+      ]
+     }
+    }
+   }
+  },
+  "condition": {
+   "resourceTypes": [
+    "main_frame"
+   ],
+   "urlFilter": "?utm_source="
+  }
+ },
+ {
+  "id": 2,
+  "priority": 1,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "transform": {
+     "queryTransform": {
+      "removeParams": [
+       "utm_source"
+      ]
+     }
+    }
+   }
+  },
+  "condition": {
+   "resourceTypes": [
+    "main_frame"
+   ],
+   "urlFilter": "&utm_source="
+  }
+ },
+ {
+  "id": 3,
+  "priority": 1,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "transform": {
+     "queryTransform": {
+      "removeParams": [
+       "utm_medium"
+      ]
+     }
+    }
+   }
+  },
+  "condition": {
+   "resourceTypes": [
+    "main_frame"
+   ],
+   "urlFilter": "?utm_medium="
+  }
+ },
+ {
+  "id": 4,
+  "priority": 1,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "transform": {
+     "queryTransform": {
+      "removeParams": [
+       "utm_medium"
+      ]
+     }
+    }
+   }
+  },
+  "condition": {
+   "resourceTypes": [
+    "main_frame"
+   ],
+   "urlFilter": "&utm_medium="
+  }
+ },
+ {
+  "id": 5,
+  "priority": 1,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "transform": {
+     "queryTransform": {
+      "removeParams": [
+       "utm_campaign"
+      ]
+     }
+    }
+   }
+  },
+  "condition": {
+   "resourceTypes": [
+    "main_frame"
+   ],
+   "urlFilter": "?utm_campaign="
+  }
+ },
+ {
+  "id": 6,
+  "priority": 1,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "transform": {
+     "queryTransform": {
+      "removeParams": [
+       "utm_campaign"
+      ]
+     }
+    }
+   }
+  },
+  "condition": {
+   "resourceTypes": [
+    "main_frame"
+   ],
+   "urlFilter": "&utm_campaign="
+  }
+ },
+ {
+  "id": 7,
+  "priority": 1,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "transform": {
+     "queryTransform": {
+      "removeParams": [
+       "utm_term"
+      ]
+     }
+    }
+   }
+  },
+  "condition": {
+   "resourceTypes": [
+    "main_frame"
+   ],
+   "urlFilter": "?utm_term="
+  }
+ },
+ {
+  "id": 8,
+  "priority": 1,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "transform": {
+     "queryTransform": {
+      "removeParams": [
+       "utm_term"
+      ]
+     }
+    }
+   }
+  },
+  "condition": {
+   "resourceTypes": [
+    "main_frame"
+   ],
+   "urlFilter": "&utm_term="
+  }
+ },
+ {
+  "id": 9,
+  "priority": 1,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "transform": {
+     "queryTransform": {
+      "removeParams": [
+       "utm_content"
+      ]
+     }
+    }
+   }
+  },
+  "condition": {
+   "resourceTypes": [
+    "main_frame"
+   ],
+   "urlFilter": "?utm_content="
+  }
+ },
+ {
+  "id": 10,
+  "priority": 1,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "transform": {
+     "queryTransform": {
+      "removeParams": [
+       "utm_content"
+      ]
+     }
+    }
+   }
+  },
+  "condition": {
+   "resourceTypes": [
+    "main_frame"
+   ],
+   "urlFilter": "&utm_content="
+  }
+ },
+ {
+  "id": 11,
+  "priority": 1,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "transform": {
+     "queryTransform": {
+      "removeParams": [
+       "utm_id"
+      ]
+     }
+    }
+   }
+  },
+  "condition": {
+   "resourceTypes": [
+    "main_frame"
+   ],
+   "urlFilter": "?utm_id="
+  }
+ },
+ {
+  "id": 12,
+  "priority": 1,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "transform": {
+     "queryTransform": {
+      "removeParams": [
+       "utm_id"
+      ]
+     }
+    }
+   }
+  },
+  "condition": {
+   "resourceTypes": [
+    "main_frame"
+   ],
+   "urlFilter": "&utm_id="
+  }
+ },
+ {
+  "id": 13,
+  "priority": 1,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "transform": {
+     "queryTransform": {
+      "removeParams": [
+       "utm_name"
+      ]
+     }
+    }
+   }
+  },
+  "condition": {
+   "resourceTypes": [
+    "main_frame"
+   ],
+   "urlFilter": "?utm_name="
+  }
+ },
+ {
+  "id": 14,
+  "priority": 1,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "transform": {
+     "queryTransform": {
+      "removeParams": [
+       "utm_name"
+      ]
+     }
+    }
+   }
+  },
+  "condition": {
+   "resourceTypes": [
+    "main_frame"
+   ],
+   "urlFilter": "&utm_name="
+  }
+ },
+ {
+  "id": 15,
+  "priority": 1,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "transform": {
+     "queryTransform": {
+      "removeParams": [
+       "fbclid"
+      ]
+     }
+    }
+   }
+  },
+  "condition": {
+   "resourceTypes": [
+    "main_frame"
+   ],
+   "urlFilter": "?fbclid="
+  }
+ },
+ {
+  "id": 16,
+  "priority": 1,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "transform": {
+     "queryTransform": {
+      "removeParams": [
+       "fbclid"
+      ]
+     }
+    }
+   }
+  },
+  "condition": {
+   "resourceTypes": [
+    "main_frame"
+   ],
+   "urlFilter": "&fbclid="
+  }
+ },
+ {
+  "id": 17,
+  "priority": 1,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "transform": {
+     "queryTransform": {
+      "removeParams": [
+       "gclid"
+      ]
+     }
+    }
+   }
+  },
+  "condition": {
+   "resourceTypes": [
+    "main_frame"
+   ],
+   "urlFilter": "?gclid="
+  }
+ },
+ {
+  "id": 18,
+  "priority": 1,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "transform": {
+     "queryTransform": {
+      "removeParams": [
+       "gclid"
+      ]
+     }
+    }
+   }
+  },
+  "condition": {
+   "resourceTypes": [
+    "main_frame"
+   ],
+   "urlFilter": "&gclid="
+  }
+ },
+ {
+  "id": 19,
+  "priority": 1,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "transform": {
+     "queryTransform": {
+      "removeParams": [
+       "dclid"
+      ]
+     }
+    }
+   }
+  },
+  "condition": {
+   "resourceTypes": [
+    "main_frame"
+   ],
+   "urlFilter": "?dclid="
+  }
+ },
+ {
+  "id": 20,
+  "priority": 1,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "transform": {
+     "queryTransform": {
+      "removeParams": [
+       "dclid"
+      ]
+     }
+    }
+   }
+  },
+  "condition": {
+   "resourceTypes": [
+    "main_frame"
+   ],
+   "urlFilter": "&dclid="
+  }
+ },
+ {
+  "id": 21,
+  "priority": 1,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "transform": {
+     "queryTransform": {
+      "removeParams": [
+       "gbraid"
+      ]
+     }
+    }
+   }
+  },
+  "condition": {
+   "resourceTypes": [
+    "main_frame"
+   ],
+   "urlFilter": "?gbraid="
+  }
+ },
+ {
+  "id": 22,
+  "priority": 1,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "transform": {
+     "queryTransform": {
+      "removeParams": [
+       "gbraid"
+      ]
+     }
+    }
+   }
+  },
+  "condition": {
+   "resourceTypes": [
+    "main_frame"
+   ],
+   "urlFilter": "&gbraid="
+  }
+ },
+ {
+  "id": 23,
+  "priority": 1,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "transform": {
+     "queryTransform": {
+      "removeParams": [
+       "wbraid"
+      ]
+     }
+    }
+   }
+  },
+  "condition": {
+   "resourceTypes": [
+    "main_frame"
+   ],
+   "urlFilter": "?wbraid="
+  }
+ },
+ {
+  "id": 24,
+  "priority": 1,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "transform": {
+     "queryTransform": {
+      "removeParams": [
+       "wbraid"
+      ]
+     }
+    }
+   }
+  },
+  "condition": {
+   "resourceTypes": [
+    "main_frame"
+   ],
+   "urlFilter": "&wbraid="
+  }
+ },
+ {
+  "id": 25,
+  "priority": 1,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "transform": {
+     "queryTransform": {
+      "removeParams": [
+       "msclkid"
+      ]
+     }
+    }
+   }
+  },
+  "condition": {
+   "resourceTypes": [
+    "main_frame"
+   ],
+   "urlFilter": "?msclkid="
+  }
+ },
+ {
+  "id": 26,
+  "priority": 1,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "transform": {
+     "queryTransform": {
+      "removeParams": [
+       "msclkid"
+      ]
+     }
+    }
+   }
+  },
+  "condition": {
+   "resourceTypes": [
+    "main_frame"
+   ],
+   "urlFilter": "&msclkid="
+  }
+ },
+ {
+  "id": 27,
+  "priority": 1,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "transform": {
+     "queryTransform": {
+      "removeParams": [
+       "mc_eid"
+      ]
+     }
+    }
+   }
+  },
+  "condition": {
+   "resourceTypes": [
+    "main_frame"
+   ],
+   "urlFilter": "?mc_eid="
+  }
+ },
+ {
+  "id": 28,
+  "priority": 1,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "transform": {
+     "queryTransform": {
+      "removeParams": [
+       "mc_eid"
+      ]
+     }
+    }
+   }
+  },
+  "condition": {
+   "resourceTypes": [
+    "main_frame"
+   ],
+   "urlFilter": "&mc_eid="
+  }
+ },
+ {
+  "id": 29,
+  "priority": 1,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "transform": {
+     "queryTransform": {
+      "removeParams": [
+       "_hsenc"
+      ]
+     }
+    }
+   }
+  },
+  "condition": {
+   "resourceTypes": [
+    "main_frame"
+   ],
+   "urlFilter": "?_hsenc="
+  }
+ },
+ {
+  "id": 30,
+  "priority": 1,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "transform": {
+     "queryTransform": {
+      "removeParams": [
+       "_hsenc"
+      ]
+     }
+    }
+   }
+  },
+  "condition": {
+   "resourceTypes": [
+    "main_frame"
+   ],
+   "urlFilter": "&_hsenc="
+  }
+ },
+ {
+  "id": 31,
+  "priority": 1,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "transform": {
+     "queryTransform": {
+      "removeParams": [
+       "_hsmi"
+      ]
+     }
+    }
+   }
+  },
+  "condition": {
+   "resourceTypes": [
+    "main_frame"
+   ],
+   "urlFilter": "?_hsmi="
+  }
+ },
+ {
+  "id": 32,
+  "priority": 1,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "transform": {
+     "queryTransform": {
+      "removeParams": [
+       "_hsmi"
+      ]
+     }
+    }
+   }
+  },
+  "condition": {
+   "resourceTypes": [
+    "main_frame"
+   ],
+   "urlFilter": "&_hsmi="
+  }
+ },
+ {
+  "id": 33,
+  "priority": 1,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "transform": {
+     "queryTransform": {
+      "removeParams": [
+       "igshid"
+      ]
+     }
+    }
+   }
+  },
+  "condition": {
+   "resourceTypes": [
+    "main_frame"
+   ],
+   "urlFilter": "?igshid="
+  }
+ },
+ {
+  "id": 34,
+  "priority": 1,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "transform": {
+     "queryTransform": {
+      "removeParams": [
+       "igshid"
+      ]
+     }
+    }
+   }
+  },
+  "condition": {
+   "resourceTypes": [
+    "main_frame"
+   ],
+   "urlFilter": "&igshid="
+  }
+ },
+ {
+  "id": 35,
+  "priority": 1,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "transform": {
+     "queryTransform": {
+      "removeParams": [
+       "yclid"
+      ]
+     }
+    }
+   }
+  },
+  "condition": {
+   "resourceTypes": [
+    "main_frame"
+   ],
+   "urlFilter": "?yclid="
+  }
+ },
+ {
+  "id": 36,
+  "priority": 1,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "transform": {
+     "queryTransform": {
+      "removeParams": [
+       "yclid"
+      ]
+     }
+    }
+   }
+  },
+  "condition": {
+   "resourceTypes": [
+    "main_frame"
+   ],
+   "urlFilter": "&yclid="
+  }
+ },
+ {
+  "id": 37,
+  "priority": 1,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "transform": {
+     "queryTransform": {
+      "removeParams": [
+       "twclid"
+      ]
+     }
+    }
+   }
+  },
+  "condition": {
+   "resourceTypes": [
+    "main_frame"
+   ],
+   "urlFilter": "?twclid="
+  }
+ },
+ {
+  "id": 38,
+  "priority": 1,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "transform": {
+     "queryTransform": {
+      "removeParams": [
+       "twclid"
+      ]
+     }
+    }
+   }
+  },
+  "condition": {
+   "resourceTypes": [
+    "main_frame"
+   ],
+   "urlFilter": "&twclid="
+  }
+ },
+ {
+  "id": 39,
+  "priority": 1,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "transform": {
+     "queryTransform": {
+      "removeParams": [
+       "ttclid"
+      ]
+     }
+    }
+   }
+  },
+  "condition": {
+   "resourceTypes": [
+    "main_frame"
+   ],
+   "urlFilter": "?ttclid="
+  }
+ },
+ {
+  "id": 40,
+  "priority": 1,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "transform": {
+     "queryTransform": {
+      "removeParams": [
+       "ttclid"
+      ]
+     }
+    }
+   }
+  },
+  "condition": {
+   "resourceTypes": [
+    "main_frame"
+   ],
+   "urlFilter": "&ttclid="
+  }
+ },
+ {
+  "id": 41,
+  "priority": 1,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "transform": {
+     "queryTransform": {
+      "removeParams": [
+       "oly_enc_id"
+      ]
+     }
+    }
+   }
+  },
+  "condition": {
+   "resourceTypes": [
+    "main_frame"
+   ],
+   "urlFilter": "?oly_enc_id="
+  }
+ },
+ {
+  "id": 42,
+  "priority": 1,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "transform": {
+     "queryTransform": {
+      "removeParams": [
+       "oly_enc_id"
+      ]
+     }
+    }
+   }
+  },
+  "condition": {
+   "resourceTypes": [
+    "main_frame"
+   ],
+   "urlFilter": "&oly_enc_id="
+  }
+ },
+ {
+  "id": 43,
+  "priority": 1,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "transform": {
+     "queryTransform": {
+      "removeParams": [
+       "oly_anon_id"
+      ]
+     }
+    }
+   }
+  },
+  "condition": {
+   "resourceTypes": [
+    "main_frame"
+   ],
+   "urlFilter": "?oly_anon_id="
+  }
+ },
+ {
+  "id": 44,
+  "priority": 1,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "transform": {
+     "queryTransform": {
+      "removeParams": [
+       "oly_anon_id"
+      ]
+     }
+    }
+   }
+  },
+  "condition": {
+   "resourceTypes": [
+    "main_frame"
+   ],
+   "urlFilter": "&oly_anon_id="
+  }
+ },
+ {
+  "id": 45,
+  "priority": 1,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "transform": {
+     "queryTransform": {
+      "removeParams": [
+       "vero_id"
+      ]
+     }
+    }
+   }
+  },
+  "condition": {
+   "resourceTypes": [
+    "main_frame"
+   ],
+   "urlFilter": "?vero_id="
+  }
+ },
+ {
+  "id": 46,
+  "priority": 1,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "transform": {
+     "queryTransform": {
+      "removeParams": [
+       "vero_id"
+      ]
+     }
+    }
+   }
+  },
+  "condition": {
+   "resourceTypes": [
+    "main_frame"
+   ],
+   "urlFilter": "&vero_id="
+  }
+ },
+ {
+  "id": 47,
+  "priority": 1,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "transform": {
+     "queryTransform": {
+      "removeParams": [
+       "mkt_tok"
+      ]
+     }
+    }
+   }
+  },
+  "condition": {
+   "resourceTypes": [
+    "main_frame"
+   ],
+   "urlFilter": "?mkt_tok="
+  }
+ },
+ {
+  "id": 48,
+  "priority": 1,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "transform": {
+     "queryTransform": {
+      "removeParams": [
+       "mkt_tok"
+      ]
+     }
+    }
+   }
+  },
+  "condition": {
+   "resourceTypes": [
+    "main_frame"
+   ],
+   "urlFilter": "&mkt_tok="
+  }
+ },
+ {
+  "id": 49,
+  "priority": 1,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "transform": {
+     "queryTransform": {
+      "removeParams": [
+       "__s"
+      ]
+     }
+    }
+   }
+  },
+  "condition": {
+   "resourceTypes": [
+    "main_frame"
+   ],
+   "urlFilter": "?__s="
+  }
+ },
+ {
+  "id": 50,
+  "priority": 1,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "transform": {
+     "queryTransform": {
+      "removeParams": [
+       "__s"
+      ]
+     }
+    }
+   }
+  },
+  "condition": {
+   "resourceTypes": [
+    "main_frame"
+   ],
+   "urlFilter": "&__s="
+  }
+ },
+ {
+  "id": 51,
+  "priority": 1,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "transform": {
+     "queryTransform": {
+      "removeParams": [
+       "ck_subscriber_id"
+      ]
+     }
+    }
+   }
+  },
+  "condition": {
+   "resourceTypes": [
+    "main_frame"
+   ],
+   "urlFilter": "?ck_subscriber_id="
+  }
+ },
+ {
+  "id": 52,
+  "priority": 1,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "transform": {
+     "queryTransform": {
+      "removeParams": [
+       "ck_subscriber_id"
+      ]
+     }
+    }
+   }
+  },
+  "condition": {
+   "resourceTypes": [
+    "main_frame"
+   ],
+   "urlFilter": "&ck_subscriber_id="
+  }
+ },
+ {
+  "id": 53,
+  "priority": 1,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "transform": {
+     "queryTransform": {
+      "removeParams": [
+       "srsltid"
+      ]
+     }
+    }
+   }
+  },
+  "condition": {
+   "resourceTypes": [
+    "main_frame"
+   ],
+   "urlFilter": "?srsltid="
+  }
+ },
+ {
+  "id": 54,
+  "priority": 1,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "transform": {
+     "queryTransform": {
+      "removeParams": [
+       "srsltid"
+      ]
+     }
+    }
+   }
+  },
+  "condition": {
+   "resourceTypes": [
+    "main_frame"
+   ],
+   "urlFilter": "&srsltid="
+  }
+ }
+]

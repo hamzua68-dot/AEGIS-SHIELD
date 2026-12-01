@@ -1,0 +1,55 @@
+[
+ {
+  "id": 1,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "requestDomains": [
+    "googletagmanager.com",
+    "mixpanel.com",
+    "mxpnl.com",
+    "segment.io",
+    "api.segment.io",
+    "cdn.segment.com",
+    "amplitude.com",
+    "api.amplitude.com",
+    "cdn.amplitude.com",
+    "nr-data.net",
+    "js-agent.newrelic.com",
+    "tags.tiqcdn.com",
+    "assets.adobedtm.com",
+    "ensighten.com",
+    "addthis.com",
+    "addthisedge.com",
+    "sharethis.com",
+    "onesignal.com",
+    "cdn.onesignal.com",
+    "pushengage.com",
+    "pushcrew.com",
+    "subscribers.com",
+    "webpushr.com",
+    "pushowl.com",
+    "fpjs.io",
+    "fpcdn.io",
+    "openfpcdn.io",
+    "clicktale.net"
+   ],
+   "domainType": "thirdParty"
+  }
+ },
+ {
+  "id": 2,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "resourceTypes": [
+    "ping"
+   ],
+   "domainType": "thirdParty"
+  }
+ }
+]

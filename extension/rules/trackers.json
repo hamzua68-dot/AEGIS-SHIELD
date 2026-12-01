@@ -1,0 +1,151 @@
+[
+ {
+  "id": 1,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "requestDomains": [
+    "google-analytics.com",
+    "analytics.google.com",
+    "scorecardresearch.com",
+    "quantserve.com",
+    "quantcount.com",
+    "hotjar.com",
+    "hotjar.io",
+    "mouseflow.com",
+    "fullstory.com",
+    "crazyegg.com",
+    "clarity.ms",
+    "chartbeat.com",
+    "chartbeat.net",
+    "heapanalytics.com",
+    "krxd.net",
+    "bluekai.com",
+    "demdex.net",
+    "everesttech.net",
+    "omtrdc.net",
+    "2o7.net",
+    "imrworldwide.com",
+    "exelator.com",
+    "rlcdn.com",
+    "bat.bing.com",
+    "px.ads.linkedin.com",
+    "analytics.tiktok.com",
+    "analytics.twitter.com",
+    "ads-twitter.com",
+    "ct.pinterest.com",
+    "tr.snapchat.com",
+    "siteimproveanalytics.com",
+    "statcounter.com",
+    "histats.com",
+    "mc.yandex.ru",
+    "mc.yandex.com",
+    "top-fwz1.mail.ru",
+    "counter.yadro.ru",
+    "hm.baidu.com",
+    "cnzz.com",
+    "bounceexchange.com",
+    "bouncex.net",
+    "permutive.com",
+    "permutive.app",
+    "tapad.com",
+    "id5-sync.com",
+    "crwdcntrl.net",
+    "agkn.com",
+    "mathtag.com",
+    "eyeota.net",
+    "getclicky.com",
+    "woopra.com",
+    "gemius.pl",
+    "webtrendslive.com",
+    "mookie1.com",
+    "tynt.com",
+    "dotomi.com",
+    "adsymptotic.com",
+    "trk.kissmetrics.io",
+    "luckyorange.com",
+    "luckyorange.net",
+    "inspectlet.com",
+    "smartlook.com",
+    "sessioncam.com",
+    "contentsquare.net",
+    "decibelinsight.net",
+    "quantummetric.com",
+    "glassboxdigital.io",
+    "hs-analytics.net",
+    "hsadspixel.net",
+    "snap.licdn.com",
+    "cdn.mxpnl.com"
+   ],
+   "domainType": "thirdParty"
+  }
+ },
+ {
+  "id": 2,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "urlFilter": "||connect.facebook.net^*/fbevents.js",
+   "domainType": "thirdParty"
+  }
+ },
+ {
+  "id": 3,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "urlFilter": "||facebook.com/tr/",
+   "domainType": "thirdParty"
+  }
+ },
+ {
+  "id": 4,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "urlFilter": "||facebook.com/tr?",
+   "domainType": "thirdParty"
+  }
+ },
+ {
+  "id": 5,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "urlFilter": "||sc-static.net/scevent.min.js",
+   "domainType": "thirdParty"
+  }
+ },
+ {
+  "id": 6,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "urlFilter": "||google.com/pagead/",
+   "domainType": "thirdParty"
+  }
+ },
+ {
+  "id": 7,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "urlFilter": "||google.com/ads/",
+   "domainType": "thirdParty"
+  }
+ }
+]

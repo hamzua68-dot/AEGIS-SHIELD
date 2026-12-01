@@ -1,0 +1,6 @@
+<!doctype html><html><head><title>yt</title></head><body>
+<script>
+  const r = JSON.parse('{"playerResponse":{"adPlacements":[1],"videoDetails":{"id":"x"}},"adPlacements":[2],"playerAds":[3]}');
+  window.ytInitialPlayerResponse = { adPlacements: [1], videoDetails: {} };
+  document.title = ('adPlacements' in r || 'playerAds' in r || 'adPlacements' in r.playerResponse || 'adPlacements' in window.ytInitialPlayerResponse) ? 'ADS-PRESENT' : 'CLEAN';
+</script></body></html>

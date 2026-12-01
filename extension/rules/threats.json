@@ -1,0 +1,48 @@
+[
+ {
+  "id": 1,
+  "priority": 10000,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "requestDomains": [
+    "coinhive.com",
+    "coin-hive.com",
+    "authedmine.com",
+    "crypto-loot.com",
+    "cryptoloot.pro",
+    "coinimp.com",
+    "webminepool.com",
+    "jsecoin.com",
+    "minero.cc",
+    "ppoi.org",
+    "monerominer.rocks",
+    "webmine.cz",
+    "cryptonoter.com",
+    "coinerra.com",
+    "minemytraffic.com",
+    "hashing.win",
+    "2giga.link",
+    "coinpot.co",
+    "coin-have.com",
+    "freecontent.bid"
+   ],
+   "resourceTypes": [
+    "main_frame",
+    "sub_frame",
+    "stylesheet",
+    "script",
+    "image",
+    "font",
+    "object",
+    "xmlhttprequest",
+    "ping",
+    "csp_report",
+    "media",
+    "websocket",
+    "other"
+   ]
+  }
+ }
+]

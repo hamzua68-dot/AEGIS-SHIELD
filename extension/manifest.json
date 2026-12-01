@@ -1,0 +1,51 @@
+{
+  "manifest_version": 3,
+  "name": "Aegis Shield",
+  "short_name": "Aegis",
+  "version": "1.0.0",
+  "description": "Private, intelligent ad, tracker and malware blocker with Smart Detection that finds ads filter lists miss.",
+  "minimum_chrome_version": "121",
+  "icons": { "16": "icons/icon-16.png", "32": "icons/icon-32.png", "48": "icons/icon-48.png", "128": "icons/icon-128.png" },
+  "action": {
+    "default_popup": "ui/popup.html",
+    "default_title": "Aegis Shield",
+    "default_icon": { "16": "icons/icon-16.png", "32": "icons/icon-32.png", "48": "icons/icon-48.png" }
+  },
+  "options_page": "ui/dashboard.html",
+  "background": { "service_worker": "src/background/sw.js", "type": "module" },
+  "permissions": [
+    "declarativeNetRequest",
+    "declarativeNetRequestFeedback",
+    "storage",
+    "unlimitedStorage",
+    "scripting",
+    "tabs",
+    "webNavigation",
+    "webRequest",
+    "alarms"
+  ],
+  "host_permissions": ["<all_urls>"],
+  "declarative_net_request": {
+    "rule_resources": [
+      { "id": "ads", "enabled": true, "path": "rules/ads.json" },
+      { "id": "trackers", "enabled": true, "path": "rules/trackers.json" },
+      { "id": "trackers_strict", "enabled": false, "path": "rules/trackers_strict.json" },
+      { "id": "threats", "enabled": true, "path": "rules/threats.json" },
+      { "id": "youtube", "enabled": true, "path": "rules/youtube.json" },
+      { "id": "url_cleaning", "enabled": false, "path": "rules/url_cleaning.json" },
+      { "id": "tracker_cookies", "enabled": false, "path": "rules/tracker_cookies.json" }
+    ]
+  },
+  "content_scripts": [
+    {
+      "matches": ["http://*/*", "https://*/*"],
+      "js": ["src/content/signals.js", "src/content/content.js"],
+      "run_at": "document_start",
+      "all_frames": true,
+      "match_about_blank": true
+    }
+  ],
+  "content_security_policy": {
+    "extension_pages": "script-src 'self'; object-src 'none'; base-uri 'none'"
+  }
+}
